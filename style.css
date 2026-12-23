@@ -45,7 +45,7 @@ h1 em { color: #c4d6ae; font-weight: 500; }
 canvas { display: block; width: 100%; aspect-ratio: 1.375; outline: none; cursor: crosshair; }
 .canvas-caption { display: flex; justify-content: space-between; position: absolute; right: 0; bottom: 0; left: 0; padding: 12px 17px; color: rgba(226, 221, 201, .77); background: linear-gradient(transparent, rgba(6, 20, 17, .68)); font: 9px "DM Mono", monospace; letter-spacing: .12em; pointer-events: none; }
 .caption-dot { display: inline-block; width: 5px; height: 5px; margin: 0 7px 1px 0; border-radius: 50%; }
-.jade-dot { background: #a7d39d; box-shadow: 0 0 7px #98cd8c; }
+.jade-dot { background: #9bc492; box-shadow: 0 0 7px #98cd8c; }
 .gold-dot { margin: 0 0 1px 7px; background: #d6ba7d; }
 
 .control-panel { display: flex; flex-direction: column; min-height: 100%; padding: 20px 20px 15px; border: 1px solid rgba(204, 187, 143, .22); background: linear-gradient(145deg, rgba(23, 54, 46, .97), rgba(15, 41, 36, .97)); }
