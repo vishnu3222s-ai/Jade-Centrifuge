@@ -36,7 +36,7 @@ button { font: inherit; }
 .eyebrow { margin: 0 0 5px; color: #a4aa98; font: 500 9px "DM Mono", monospace; letter-spacing: .17em; }
 h1 { margin: 0; color: #e7e2d5; font: 500 30px "Playfair Display", Georgia, serif; letter-spacing: .025em; }
 h1 em { color: #c4d6ae; font-weight: 500; }
-.edition { justify-self: end; color: #98a496; font: 500 9px "DM Mono", monospace; letter-spacing: .13em; }
+.edition { justify-self: end; color: #94b38f; font: 500 9px "DM Mono", monospace; letter-spacing: .13em; }
 .edition b { color: #c8b783; font-weight: 400; margin-left: 7px; }
 .live-dot { display: inline-block; width: 6px; height: 6px; margin-right: 7px; border-radius: 50%; background: #92be8d; box-shadow: 0 0 9px #88bd82; }
 
