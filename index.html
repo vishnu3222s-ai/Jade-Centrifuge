@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102f29">
+  <title>G1461: Jade Centrifuge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="masthead">
+      <a class="wordmark" href="#" aria-label="Jade Centrifuge home">
+        <span class="seal">玉</span>
+        <span>IMPERIAL <b>ATELIER</b></span>
+      </a>
+      <div class="game-title">
+        <p class="eyebrow">THE CELESTIAL GARDEN · LOGIC SERIES 1461</p>
+        <h1>Jade <em>Centrifuge</em></h1>
+      </div>
+      <div class="edition"><span class="live-dot"></span> FIELD STUDY <b>NO. 02</b></div>
+    </header>
+
+    <section class="game-layout" aria-label="Jade Centrifuge puzzle">
+      <div class="stage">
+        <canvas id="game" aria-label="Rotating jade drum puzzle board" tabindex="0"></canvas>
+        <div class="canvas-caption">
+          <span><i class="caption-dot jade-dot"></i> JADE GARDEN · INNER COURT</span>
+          <span class="caption-right">EST. 1461 <i class="caption-dot gold-dot"></i></span>
+        </div>
+      </div>
+
+      <aside class="control-panel">
+        <div class="panel-topline"><span>THE MECHANISM</span><span class="panel-number">01 / 02</span></div>
+        <div class="level-heading">
+          <div class="level-seal" id="levelSeal">I</div>
+          <div>
+            <p class="eyebrow">TRIAL <span id="levelNumber">01</span></p>
+            <h2 id="levelName">The Quiet Current</h2>
+          </div>
+        </div>
+        <p class="level-copy" id="levelDescription">Turn each density drum until the stones meet at the north gate. Build an alternating-polarity bridge to the collector.</p>
+
+        <div class="readout-row">
+          <div class="readout"><span class="readout-label">SELECTED DRUM</span><strong id="selectedDrum">INNER</strong></div>
+          <div class="readout"><span class="readout-label">ROTATIONS</span><strong id="turnCount">00</strong></div>
+        </div>
+
+        <div class="drum-selector" aria-label="Select a drum">
+          <button type="button" class="drum-button active" data-drum="0"><span class="mini-ring"></span><span>INNER</span><kbd>1</kbd></button>
+          <button type="button" class="drum-button" data-drum="1"><span class="mini-ring"></span><span>MIDDLE</span><kbd>2</kbd></button>
+          <button type="button" class="drum-button" data-drum="2"><span class="mini-ring"></span><span>OUTER</span><kbd>3</kbd></button>
+          <button type="button" class="drum-button fourth" data-drum="3"><span class="mini-ring"></span><span>RIM</span><kbd>4</kbd></button>
+        </div>
+
+        <div class="rotation-controls">
+          <button type="button" class="turn-button" id="turnLeft" aria-label="Rotate selected drum counter-clockwise"><span>↶</span> TURN LEFT</button>
+          <button type="button" class="turn-button turn-right" id="turnRight" aria-label="Rotate selected drum clockwise">TURN RIGHT <span>↷</span></button>
+        </div>
+
+        <div class="bridge-status">
+          <div class="section-label"><span>BRIDGE INTEGRITY</span><span id="bridgeText">UNFORMED</span></div>
+          <div class="bridge-track"><span id="bridgeFill"></span></div>
+          <p id="bridgeHint">Opposite jade polarities must touch at every drum.</p>
+        </div>
+
+        <div class="stress-status">
+          <div class="section-label"><span>COUNTERWEIGHT STRAIN</span><span id="stressText">0 / 3</span></div>
+          <div class="stress-track"><span id="stressFill"></span></div>
+          <p>Each passing weight tests the unfinished bridge.</p>
+        </div>
+
+        <div class="panel-footer">
+          <button type="button" class="text-button" id="soundToggle" aria-pressed="true"><span class="sound-icon">♫</span> SOUND ON</button>
+          <button type="button" class="text-button" id="restart">↻ RESTART</button>
+        </div>
+        <div class="keyboard-hint"><span>KEYS</span> <kbd>←</kbd> <kbd>→</kbd> TURN <i>·</i> <kbd>1–4</kbd> SELECT</div>
+      </aside>
+    </section>
+
+    <footer class="page-footer">
+      <span>AN EXERCISE IN BALANCE, PATIENCE &amp; POLARITY</span>
+      <span>MADE FOR THE IMPERIAL GARDEN</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
