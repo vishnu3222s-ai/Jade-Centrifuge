@@ -119,7 +119,7 @@ kbd { display: inline-grid; place-items: center; min-width: 16px; height: 17px; 
   .drum-selector { grid-template-columns: repeat(3, 1fr); }
   .drum-selector.has-four { grid-template-columns: repeat(4, 1fr); }
   .drum-button { justify-content: center; min-height: 40px; font-size: 9px; }
-  .panel-footer { margin-top: 18px; }
+  .panel-footer { margin-to: 18px; }
   .page-footer { gap: 15px; font-size: 7px; }
 }
 
