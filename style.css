@@ -30,7 +30,7 @@ button { font: inherit; }
 .app-shell { width: min(1440px, 100%); margin: 0 auto; padding: 27px 46px 20px; }
 .masthead { display: grid; grid-template-columns: 1fr 1.15fr 1fr; align-items: center; min-height: 83px; border-bottom: 1px solid var(--line); }
 .wordmark { display: flex; align-items: center; gap: 11px; color: #b7c1af; font: 500 9px "DM Mono", monospace; letter-spacing: .16em; text-decoration: none; }
-.wordmark b { color: #e0d1a7; font-weight: 400; }
+.wordmark b { color: #e7d6a8; font-weight: 400; }
 .seal { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid #c8ae77; color: #d7bd85; font-size: 19px; line-height: 1; }
 .game-title { text-align: center; padding-bottom: 11px; }
 .eyebrow { margin: 0 0 5px; color: #a4aa98; font: 500 9px "DM Mono", monospace; letter-spacing: .17em; }
