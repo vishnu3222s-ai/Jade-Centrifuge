@@ -491,6 +491,11 @@
     ctx.arc(0, 0, primary ? 3.3 : 2.3, 0, TAU);
     ctx.fill();
     if (primary) {
+      ctx.fillStyle = "#24483d";
+      ctx.font = "bold 7px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(polarity > 0 ? "+" : "−", 0, .3);
       ctx.strokeStyle = "rgba(244,226,164,.65)";
       ctx.lineWidth = 1;
       ctx.beginPath(); ctx.arc(0, 0, radius + 4 + Math.sin(state.tick * .4 + ringIndex) * 1.2, 0, TAU); ctx.stroke();
@@ -658,6 +663,15 @@
 
   canvas.addEventListener("pointerdown", event => {
     pointer = canvasPoint(event);
+    if (state.gameStatus === "won") {
+      if (levelIndex === 0) nextLevel();
+      else restart();
+      return;
+    }
+    if (state.gameStatus === "lost") {
+      restart();
+      return;
+    }
     const dx = pointer.x - board.cx;
     const dy = pointer.y - board.cy;
     const dist = Math.hypot(dx, dy) / board.scale;
@@ -665,16 +679,12 @@
     if (ringIndex >= 0) {
       selectDrum(ringIndex);
       canvas.focus();
-    } else if (state.gameStatus === "won" && levelIndex === 0) {
-      nextLevel();
-    } else if (state.gameStatus !== "playing") {
-      restart();
     }
   });
 
-  canvas.addEventListener("keydown", handleKey);
   document.addEventListener("keydown", event => {
-    if (event.target === canvas || event.target instanceof HTMLButtonElement) return;
+    if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement ||
+        event.target instanceof HTMLSelectElement || event.target.isContentEditable) return;
     handleKey(event);
   });
 
