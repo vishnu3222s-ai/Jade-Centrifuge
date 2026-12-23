@@ -90,7 +90,7 @@ h2 { margin: 0; color: #e6e1d4; font: 500 18px "Playfair Display", Georgia, seri
 .panel-footer { display: flex; justify-content: space-between; margin-top: auto; padding-top: 20px; }
 .text-button { padding: 5px 0; border: 0; color: #aab4a6; background: transparent; cursor: pointer; font: 9px "DM Mono", monospace; letter-spacing: .1em; }
 .text-button:hover { color: #e1d4ab; }
-.sound-icon { margin-right: 4px; color: #d4ba7e; font-size: 13px; vertical-align: -1px; }
+.sound-icon { margin-right: 4px; color: #d1b573; font-size: 13px; vertical-align: -1px; }
 .keyboard-hint { margin-top: 10px; padding-top: 11px; border-top: 1px solid var(--line); color: #83938a; font: 8px "DM Mono", monospace; letter-spacing: .05em; }
 .keyboard-hint span { margin-right: 6px; color: #b3b29d; letter-spacing: .12em; }
 kbd { display: inline-grid; place-items: center; min-width: 16px; height: 17px; margin: 0 2px; border: 1px solid rgba(206, 194, 159, .2); color: #c9c4b1; background: rgba(5, 15, 13, .22); font: 8px "DM Mono", monospace; }
