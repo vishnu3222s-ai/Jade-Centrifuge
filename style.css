@@ -20,7 +20,7 @@ body {
   color: var(--ink);
   background:
     radial-gradient(ellipse at 48% -14%, rgba(84, 125, 91, 0.21), transparent 40%),
-    radial-gradient(ellipse at 100% 65%, rgba(76, 108, 76, .11), transparent 38%),
+    radial-gradient(ellipse at 100% 65%, rgba(67, 95, 67, 0.11), transparent 38%),
     #0b211e;
   font-family: "DM Sans", sans-serif;
 }
