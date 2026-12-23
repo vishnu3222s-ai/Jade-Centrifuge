@@ -24,7 +24,7 @@
   const TAU = Math.PI * 2;
   const COLORS = {
     paper: "#e4dcc1", muted: "#a9b69f", jade: "#9bc792", light: "#d5e6b5",
-    deep: "#193d32", gold: "#d0b476", darkGold: "#80683f", stone: "#766f5f"
+    deep: "#193d32", gold: "#caad6d", darkGold: "#80683f", stone: "#766f5f"
   };
   const levels = [
     {
